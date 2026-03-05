@@ -1,0 +1,93 @@
+{
+  "projectType": "cli-tool",
+  "projectName": "alcubierre",
+  "projectDescription": "A Roblox Badge-to-Badge Place Teleporter that automates playing multiple Roblox experiences containing player badges",
+  "theme": "aspen",
+  "primaryColor": "#94cb04",
+  "lightColor": "#545454",
+  "darkColor": null,
+  "navigation": {
+    "groups": [
+      {
+        "group": "Get Started",
+        "pages": [
+          "introduction",
+          "installation",
+          "quickstart"
+        ]
+      },
+      {
+        "group": "Usage",
+        "pages": [
+          "usage/creating-lists",
+          "usage/guest-mode",
+          "usage/env-files",
+          "usage/platform-support"
+        ]
+      },
+      {
+        "group": "Command Reference",
+        "pages": [
+          "commands/overview",
+          "commands/authentication",
+          "commands/filtering",
+          "commands/behavior",
+          "commands/advanced"
+        ]
+      },
+      {
+        "group": "Guides",
+        "pages": [
+          "guides/bloxstrap",
+          "guides/sober",
+          "guides/sound-packs",
+          "guides/troubleshooting"
+        ]
+      },
+      {
+        "group": "Development",
+        "pages": [
+          "development/setup",
+          "development/building",
+          "development/contributing"
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Badge-to-badge teleportation across Roblox experiences",
+    "Support for badges, places, universes, users, and groups",
+    "Bloxstrap and Sober integration for enhanced experience",
+    "Smart filtering with thresholds for badges, votes, and visits",
+    "Automatic badge collection detection",
+    "Guest mode with 90% functionality without token",
+    "Cross-platform support (Windows, macOS, Linux)",
+    "Sound notifications for important events",
+    "Caching system for API responses"
+  ],
+  "publicApiSurface": [
+    "alcubierre",
+    "python -m alcubierre",
+    "--help",
+    "--version",
+    "--env-file / -e",
+    "--rbx-token / -t",
+    "--user-id / -u",
+    "--awarded-threshold / -at",
+    "--vote-threshold / -vt",
+    "--visits-limit / -vl",
+    "--seconds / -s",
+    "--no-bloxstrap / -nbs",
+    "--no-sober / -nsob",
+    "--sober-opts / -sopts",
+    "--open-in-browser / -ob",
+    "--verbose / -v",
+    "--very-verbose / -vv",
+    "--no-detect-one-badge / -ndob",
+    "--cache-directory / -cd",
+    "--user-agent / -ua",
+    "--save-response-cache / -src",
+    "--play-sound / -ps",
+    "--sound-pack"
+  ]
+}
